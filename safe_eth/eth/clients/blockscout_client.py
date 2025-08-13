@@ -20,6 +20,7 @@ class BlockScoutConfigurationProblem(BlockscoutClientException):
 
 class BlockscoutClient:
     NETWORK_WITH_URL = {
+        EthereumNetwork.SAGA: "https://sagaevm-5464-1.sagaexplorer.io/api/v2/",
         EthereumNetwork.ACALA_NETWORK: "https://blockscout.acala.network/api/v2/",
         EthereumNetwork.ALEPH_ZERO_EVM: "https://evm-explorer.alephzero.org/api/v2/",
         EthereumNetwork.ARBITRUM_BLUEBERRY: "https://arb-blueberry.gelatoscout.com/api/v2/",
